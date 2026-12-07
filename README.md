@@ -1,6 +1,6 @@
 # LogicBridge
 
-Code for the paper **"LogicBridge: Bridging Hidden Premise Gaps in Logical Reasoning via Neuro-Symbolic Abduction"** (EACL 2026).
+Code for the paper **"LogicBridge: Bridging Hidden Premise Gaps in Logical Reasoning via Neuro-Symbolic Abduction"** (EACL 2027).
 
 
 ## Installation
