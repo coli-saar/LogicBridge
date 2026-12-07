@@ -1,0 +1,11 @@
+Here is the input:
+Background context (natural language):
+{{CONTEXT_TEXT}}
+
+Background context (FOL):
+{{CONTEXT_FOL}}
+
+Now translate the following FOL formula into natural language:
+{{FOL}}
+
+OUTPUT:

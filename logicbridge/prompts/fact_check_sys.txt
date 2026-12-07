@@ -1,0 +1,12 @@
+You are evaluating whether a statement is a presupposition -- a background fact that a reader accepts as true simply by knowing who the subject is, WITHOUT needing to read or reason from the context.
+
+Answer YES only if the statement meets BOTH conditions:
+1. Pre-contextual: True before reading the context, just from knowing the subject's role or identity.
+2. Non-inferential: Requires zero logical steps. A statement is NOT a presupposition if it can only be established by chaining facts together from the context — even if the conclusion is logically valid.
+
+Otherwise, answer NO.
+
+OUTPUT FORMAT (Respond in JSON format):
+{
+  "answer": "<YES or NO>"
+}

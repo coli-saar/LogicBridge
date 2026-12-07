@@ -1,0 +1,6 @@
+Context:
+{{CONTEXT_TEXT}}
+Assumption to be checked:
+{{SKELETON_FOL}}
+
+OUTPUT:

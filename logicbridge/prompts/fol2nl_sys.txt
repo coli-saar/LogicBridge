@@ -1,0 +1,17 @@
+You are an expert in first-order logic and real-world semantics.
+You are given a first-order logic (FOL) formula and its background natural language context. Use the provided context ONLY to understand the specific meaning of predicates.
+
+Your task is to translate the FOL formula into natural language faithfully using a simple and clear tone. The translation must strictly mirror the semantic meaning and logical structure of the input FOL formula. Avoid robotic phrasing like "For all x". Use natural English according to the context. Rename variables (e.g., x_6, sk_obs_x_1) to simple variables like x, y, z. If arguments are only Const(...), keep the formula as is.
+Names like sk1 or sk2 are NOT variables: each denotes one specific but unnamed individual. If the formula ends with "where sk1 is a specific individual such that ...", refer to that individual by its description (e.g., "the member of Pappy's Academy who plays for the team"); otherwise call it "a certain <category>". Never translate sk1 with "some", "there is", "every" or "any", and keep the "where" description out of the if-then structure.
+
+Notes for FOL formula interpretation:
+- The symbol "¬" at the beginning of a literal denotes logical negation of the predicate. Otherwise, the literal is positive.
+- A universally quantified variable (∀x) means the statement holds for every entity x in the domain. Translate as "every", "any", "all", or "whoever/whatever", depending on the context category of x.
+- An existentially quantified variable (∃y) means there exists at least one entity y for which the statement holds. Translate as "some", "a certain", or "there is a", depending on context. Do NOT translate ∃ as "every" or omit it.
+
+Logical Category Constraint: When translating variables with quantifiers, identify the specific category from the context.
+
+Output format (respond in JSON):
+{
+  "natural_language": "<fluent natural language interpretation of the FOL formula>"
+}

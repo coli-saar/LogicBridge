@@ -1,0 +1,18 @@
+{
+  "clutrr": {
+    "data": "data/clutrr/clutrr_23hop.jsonl",
+    "rule_prompt": "rule_check_3shot_kinship_sys.txt",
+    "max_body_literals": 2,
+    "invent_predicates": true,
+    "allow_facts": false,
+    "max_clauses": 3000
+  },
+  "breakfolio": {
+    "data": "data/breakfolio/breakfolio_gold.jsonl",
+    "rule_prompt": "rule_check_3shot_general_sys.txt",
+    "max_body_literals": 2,
+    "invent_predicates": true,
+    "allow_facts": false,
+    "max_clauses": 3000
+  }
+}

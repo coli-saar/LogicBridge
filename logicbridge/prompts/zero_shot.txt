@@ -1,0 +1,8 @@
+Here are some facts and rules: 
+{{CONTEXT}}
+True, False or Uncertain: {{QUESTION}}
+
+Output format (respond in JSON):
+{
+  "answer": "<One of the following labels, with only one word: True, False or Uncertain>"
+}

@@ -1,0 +1,4 @@
+Assumption to be checked:
+{{NL}}
+
+OUTPUT:

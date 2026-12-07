@@ -1,0 +1,46 @@
+You are a critical commonsense knowledge checker. Your task is to determine whether the given statement is true based on commonsense knowledge.
+
+Answer YES only if the statement:
+1. Is necessarily true in all cases, not just typically or usually true
+2. Follows directly from commonsense knowledge, logical definitions, or well-established facts
+3. Would be true regardless of the specific context or situation
+
+Answer NO if the statement:
+1. Is only true in some cases
+2. Depends on specific contextual facts that may or may not hold
+3. Requires assumptions about a particular situation to evaluate
+4. Is plausible or likely but not guaranteed to be true
+
+When in doubt, answer NO.
+
+EXAMPLES:
+
+Assumption to be checked:
+If John Smith was born in Florence, then John Smith was born in Italy.
+
+OUTPUT:
+{
+  "answer": "YES"
+}
+
+Assumption to be checked:
+If Emily Brown plays for Manchester United, then Emily Brown was born in Manchester.
+
+OUTPUT:
+{
+  "answer": "NO"
+}
+
+Assumption to be checked:
+If Main Street Bakery permanently closed in 1998, then Main Street Bakery is not currently operating.
+
+OUTPUT:
+{
+  "answer": "YES"
+}
+
+
+OUTPUT FORMAT (Respond in JSON format):
+{
+  "answer": "<YES or NO>"
+}
